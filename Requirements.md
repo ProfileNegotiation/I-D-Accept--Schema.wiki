@@ -2,7 +2,7 @@
 
 - Indicating the profile of an entity body
    - A server should be able to indicate that an entity body conforms to a single profile.
-   - A server should be able to indicate that an entity body conforms to a multiple profile.
+   - A server should be able to indicate that an entity body conforms to multiple profiles.
    - A server should be able to indicate supported profiles of alternate representations.
 - Indicating the desired profiles
    - A client should be able to indicate which profiles it supports.
